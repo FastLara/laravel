@@ -82,13 +82,11 @@ composer create-project fastlara/laravel my-app
 cd my-app
 ```
 
-The command will be available after publication on Packagist.
-
 The starter uses the FastLara framework and Serializable Closure. To build the frontend and start the development environment, install Node.js and run `npm install`, `npm run build` and `composer run dev`.
 
 ### Octane
 
-After publication, install the optimized Octane distribution:
+Install the optimized Octane distribution:
 
 ```bash
 composer require fastlara/octane
