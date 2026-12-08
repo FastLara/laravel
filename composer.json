@@ -5,27 +5,9 @@
     "description": "The starter application for FastLara.",
     "keywords": ["fastlara", "laravel", "framework"],
     "license": "MIT",
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/FastLara/framework.git",
-            "only": ["laravel/framework"]
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/FastLara/serializable-closure.git",
-            "only": ["laravel/serializable-closure"]
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/FastLara/octane.git",
-            "only": ["laravel/octane"]
-        }
-    ],
     "require": {
         "php": "^8.3",
-        "laravel/framework": "^13.17@dev",
-        "laravel/serializable-closure": "dev-fastlara-2.x as 2.2.0",
+        "fastlara/framework": "^13.17",
         "laravel/tinker": "^3.0"
     },
     "require-dev": {
